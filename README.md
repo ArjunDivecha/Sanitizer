@@ -1,4 +1,4 @@
-# Local PII Sanitizer
+# Sanitizer
 
 A standalone, local-first PII sanitizer extracted from a privacy layer originally
 built for an AI application. It combines:
@@ -22,8 +22,8 @@ inference API.
 Requires Python 3.10–3.13.
 
 ```bash
-git clone https://github.com/ArjunDivecha/local-pii-sanitizer.git
-cd local-pii-sanitizer
+git clone https://github.com/ArjunDivecha/Sanitizer.git
+cd Sanitizer
 python -m venv .venv
 source .venv/bin/activate
 pip install -e ".[all]"

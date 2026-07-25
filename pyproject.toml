@@ -44,9 +44,9 @@ dev = [
 local-pii-sanitizer = "local_pii_sanitizer.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/ArjunDivecha/local-pii-sanitizer"
-Repository = "https://github.com/ArjunDivecha/local-pii-sanitizer"
-Issues = "https://github.com/ArjunDivecha/local-pii-sanitizer/issues"
+Homepage = "https://github.com/ArjunDivecha/Sanitizer"
+Repository = "https://github.com/ArjunDivecha/Sanitizer"
+Issues = "https://github.com/ArjunDivecha/Sanitizer/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/local_pii_sanitizer"]
